@@ -18,9 +18,13 @@ Circuit Simulator - right-click the link and select 'open in new tab'
   
 _Hook up a power source, a resistor, and an LED_  
   
+1. Click the link that says 'Click here to open the simulator in a full window'   
+  
 1. Go to 'circuits' and select blank circuit at the bottom.  
   
-1. Go to 'draw', the voltage sources are in the 'inputs and sources' - you have to click and drag to place each part.  
+1. Go to 'draw', the voltage sources are in the 'inputs and sources' - Select 'Voltage Source (2-Terminal)'  
+  
+1. You have to click and drag to place each part at the spot where you want to place them, to move a component after it is placed press the space bar then click on the object and drag it.  
    
 1. The resistors are the 2nd item on the list under draw.  
      
@@ -28,6 +32,9 @@ _Hook up a power source, a resistor, and an LED_
      
 1. Use wires (first item in the draw list) to connect your parts.  
      
+1. Your circuit should look like this:   
+![LED Circuit](https://github.com/randyshirts/Arduino101/blob/master/Circuit_01/LED_Circuit_Sim.jpg)
+  
 1. Does your circuit light up? (LEDs only work if you have the positive and negative ends hooked up correctly) if not try disconnecting your power source by deleting the wires connected to it (right-click on the wire and select delete)
 then press space bar, then select one end of the power source and drag it until it turns around.  
      
