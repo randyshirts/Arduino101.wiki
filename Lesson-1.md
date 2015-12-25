@@ -32,7 +32,7 @@ _Hook up a power source, a resistor, and an LED_
      
 1. Use wires (first item in the draw list) to connect your parts.  
      
-1. Your circuit should look like this:   
+1. Your circuit should look similar to this (it does not matter which order the resistor and LED are in the circuit):   
 ![LED Circuit](https://github.com/randyshirts/Arduino101/blob/master/Circuit_01/LED_Circuit_Sim.jpg)
   
 1. Does your circuit light up? (LEDs only work if you have the positive and negative ends hooked up correctly) if not try disconnecting your power source by deleting the wires connected to it (right-click on the wire and select delete)
