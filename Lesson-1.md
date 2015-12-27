@@ -36,10 +36,10 @@ _Hook up a power source, a resistor, and an LED_
 ![LED Circuit](https://github.com/randyshirts/Arduino101/blob/master/Circuit_01/LED_Circuit_Sim.jpg)
   
 1. Does your circuit light up? (LEDs only work if you have the positive and negative ends hooked up correctly) if not try disconnecting your power source by deleting the wires connected to it (right-click on the wire and select delete)
-then press space bar, then select one end of the power source and drag it until it turns around.  
+then press space bar, then select one end of the power source and drag it until it turns around (You can also do the same thing to turn around the LED instead).  
      
 1. The LED should light up red after you reconnect the wires.  
   
-1. After you get it to light you can change the color of the LED by right-clicking on the LED and selecting 'edit' then put 1's and 0's in the color boxes to make the color you want.  
+1. After you get it to light you can change the color of the LED by right-clicking on the LED and selecting 'edit' then put 1's and 0's in the color boxes to make the color you want. For example, 1 on red and one on blue makes purple.  
      
 1. Also try right-clicking on the resistor to edit it also. Try changing the value from 100 to 330. make it smaller and bigger and see how the current changes.  
