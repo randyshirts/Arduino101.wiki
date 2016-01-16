@@ -10,12 +10,11 @@ LEDs are little more complicated, this is a good video but don't feel bad if it 
 [LED Video](https://www.youtube.com/watch?v=GodkGafZsh4)  
   
 **Read the lesson**  
-[Lesson 1 PDF](https://github.com/randyshirts/Arduino101/blob/master/Circuit_01/SIK_Lesson1.pdf) 
-
+<a href="https://github.com/randyshirts/Arduino101/blob/master/Circuit_01/SIK_Lesson1.pdf" target="_blank">Lesson 1 PDF</a>
     
 **Play with the circuit simulator**  
 Circuit Simulator - right-click the link and select 'open in new tab'  
-[Circuit Simulator](http://lushprojects.com/circuitjs/)  
+<a href="http://lushprojects.com/circuitjs/" target="_blank">Circuit Simulator</a>  
   
 _Hook up a power source, a resistor, and an LED_  
   

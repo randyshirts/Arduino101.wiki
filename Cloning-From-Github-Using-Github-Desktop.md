@@ -1,8 +1,8 @@
 How to add Arduino101 Repository to Github Desktop on your computer
 
-1) Sign in to https://github.com/
+1) Sign in to <a href="https://github.com/" target="_blank">github.com</a>
 
-2) Go to https://github.com/randyshirts/Arduino101
+2) Go to <a href="https://github.com/randyshirts/Arduino101" target="_blank">The Arduino101 Repository</a>
  
 3) Click on the ‘Save to Github Desktop’ button, which is to the left of the ‘download zip’ button, and to the right of the 'Copy to clipboard' button, on the right-middle part of the screen. (Make sure you are signed in to github.com or it will send you to a download link)
 
