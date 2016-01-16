@@ -70,5 +70,5 @@
   
 1. Look at the code in the Arduino IDE that Ardublock created. Can you see which blocks of code relate to which lines of code in the Arduino IDE? See if you can figure it out. We will discuss this in class.  
   
-
+1. Feel free to change the code and see what happens. Change the number on the delay block. Take away a block and see what happens. Experiment.  
   
