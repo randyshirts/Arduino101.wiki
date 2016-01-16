@@ -21,6 +21,8 @@ How to add Arduino101 Repository to Github Desktop on your computer
 8) Click the ‘Create new branch’ button
  
 9) Click the 'publish' button in the top-right corner. 
-
+  
+![Sync/Publish Button](https://github.com/randyshirts/Arduino101/blob/master/GithubDesktopSyncButton.png)  
+  
 10) Now if you got to the directory on your computer where you saved the 'Arduino101' repository in step 5, you will see all the files that I have thus far uploaded to this project. This includes all of the circuit instructions and the code to program them. This is your own branch so you can change and alter the files any way you wish.
   
