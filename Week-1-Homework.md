@@ -1,6 +1,6 @@
 # Week 1 Homework  
   
-1. If you have not done so already - clone the Arduino101 repository to your computer and create your own branch([Instructions](https://github.com/randyshirts/Arduino101/wiki/Cloning-From-Github-Using-Github-Desktop))  
+1. If you have not done so already - clone the Arduino101 repository to your computer and create your own branch(<a href="https://github.com/randyshirts/Arduino101/wiki/Cloning-From-Github-Using-Github-Desktop" target="_blank">Instructions</a>)  
   
 1. In Github Desktop - select Arduino101, change the branch to master then sync 
   
@@ -10,11 +10,11 @@
 
 1. Switch to your branch then 'Update from Master'  
   
-1. Download the Arduino IDE([Download](https://www.arduino.cc/en/Main/Software)). Skip if you have already installed Arduino.  
+1. Download the Arduino IDE(<a href="https://www.arduino.cc/en/Main/Software" target="_blank">Download</a>). Skip if you have already installed Arduino.  
   
-1. Install ArduBlock ([Instructions](https://github.com/randyshirts/Arduino101/wiki/Installing-ArduBlock))  
+1. Install ArduBlock (<a href="https://github.com/randyshirts/Arduino101/wiki/Installing-ArduBlock" target="_blank">Ardublock Instructions</a>)  
   
-1. Build the circuit exactly as it is shown on page 5 of the lesson ([click here](https://github.com/randyshirts/Arduino101/blob/master/Circuit_01/SIK_Lesson1.pdf) or go to Arduino101/Circuit_01/ on your computer and open SIK_Lesson1.pdf)    
+1. Build the circuit exactly as it is shown on page 5 of the lesson (<a href="https://github.com/randyshirts/Arduino101/blob/master/Circuit_01/SIK_Lesson1.pdf" target="_blank">Click here</a> or go to Arduino101/Circuit_01/ on your computer and open SIK_Lesson1.pdf)    
   
 1. Find your /Arduino101/Circuit_01/ directory and open the Circuit_01.ino file  
   
