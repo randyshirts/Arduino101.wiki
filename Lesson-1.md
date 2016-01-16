@@ -10,7 +10,8 @@ LEDs are little more complicated, this is a good video but don't feel bad if it 
 [LED Video](https://www.youtube.com/watch?v=GodkGafZsh4)  
   
 **Read the lesson**  
-[Lesson 1 PDF](https://github.com/randyshirts/Arduino101/blob/master/SIK_Lesson1.pdf) 
+[Lesson 1 PDF](https://github.com/randyshirts/Arduino101/blob/master/Circuit_01/SIK_Lesson1.pdf) 
+
     
 **Play with the circuit simulator**  
 Circuit Simulator - right-click the link and select 'open in new tab'  
