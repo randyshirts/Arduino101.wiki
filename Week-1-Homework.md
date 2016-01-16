@@ -9,7 +9,9 @@
   
 	![Sync](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/GithubDesktopSyncButton.png)  
 
-1. Switch to your branch then 'Update from Master'  
+1. Change the branch to your name then press 'Update from Master' 
+  
+	![Update from Master](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/GithubDesktopUpdateFromMaster.png)   
   
 ##Install Arduino and Ardublock  
 1. Download the Arduino IDE(<a href="https://www.arduino.cc/en/Main/Software" target="_blank">Download</a>). Skip if you have already installed Arduino.  
