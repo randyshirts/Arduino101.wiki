@@ -13,7 +13,7 @@
   
 	![Update from Master](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/GithubDesktopUpdateFromMaster.png)   
   
-##Install Arduino and Ardublock  
+##Install Arduino and Ardublock (Skip if already completed)
 1. Download the Arduino IDE(<a href="https://www.arduino.cc/en/Main/Software" target="_blank">Download</a>). Skip if you have already installed Arduino.  
   
 1. Install ArduBlock (<a href="https://github.com/randyshirts/Arduino101/wiki/Installing-ArduBlock" target="_blank">Ardublock Instructions</a>)  
