@@ -3,13 +3,13 @@
 ##Preparing Github  
 1. If you have not done so already - clone the Arduino101 repository to your computer and create your own branch(<a href="https://github.com/randyshirts/Arduino101/wiki/Cloning-From-Github-Using-Github-Desktop" target="_blank">Instructions</a>)  
   
-2. In Github Desktop - select Arduino101, change the branch to master then sync 
+1. Open Github Desktop - select Arduino101 on the left, change the branch to master then sync 
   
-![Change Branch](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/GithubDesktopBranchSelector.png)  
+	![Change Branch](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/GithubDesktopBranchSelector.png)  
   
-![Sync](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/GithubDesktopSyncButton.png)  
+	![Sync](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/GithubDesktopSyncButton.png)  
 
-3. Switch to your branch then 'Update from Master'  
+1. Switch to your branch then 'Update from Master'  
   
 ##Install Arduino and Ardublock  
 1. Download the Arduino IDE(<a href="https://www.arduino.cc/en/Main/Software" target="_blank">Download</a>). Skip if you have already installed Arduino.  
