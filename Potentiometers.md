@@ -4,11 +4,11 @@
 <a href="https://www.youtube.com/watch?v=uLUpB2JcrIs" target="_blank">Explaining how potentiometers control guitar volume</a>  
   
 ###Inside a potentiometer  
-<a href="https://www.youtube.com/watch?v=rUkrpqEmXb8" target="_blank">Inside a potentiometer</a>. Only watch to the 5:30 mark in the video, ##you do not need to watch the whole thing##.  
+<a href="https://www.youtube.com/watch?v=rUkrpqEmXb8" target="_blank">Inside a potentiometer</a>. Only watch to the 5:30 mark in the video, **you do not need to watch the whole thing**.  
   
 ###Voltage Dividers  
 <a href="https://www.youtube.com/watch?v=EQtwsWJuUPs" target="_blank">Voltage Divider Tutorial</a>  
-<a href="https://www.youtube.com/watch?v=Htk9xmfoQlg" target="_blank">Voltage Divider Math</a>. Watch until the 4:10 mark. ##You do not need to watch the whole thing##
+<a href="https://www.youtube.com/watch?v=Htk9xmfoQlg" target="_blank">Voltage Divider Math</a>. Watch until the 4:10 mark. **You do not need to watch the whole thing**
   
 ###Read the lesson
 <a href="https://github.com/randyshirts/Arduino101/blob/master/Circuit_02/SIK_Lesson2.pdf" target="_blank">Potentiometer Inventor's kit lesson</a>  
@@ -35,7 +35,7 @@ Open the <a href="http://lushprojects.com/circuitjs/" target="_blank">Circuit Si
      
 1. Use wires (first item in the draw list) to connect your parts. 
   
-1. Use the 'Resistance' slider on the far right of the screen to change the potentiometer wiper position. Change the potentiometer value so that it R1 and R2 are both 500. You can see the  
+1. Use the 'Resistance' slider on the far right of the screen to change the potentiometer wiper position. Change the potentiometer value so that its R1 and R2 values are both 500. You can see the  
       values of R1 and R2 by looking at the text that appears near the bottom of the screen as you change the slider.  
 	  
   ![Voltage Divider Simulation](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/PotSimulatorVoltageDivHighlighted.png)  
@@ -52,11 +52,11 @@ Open the <a href="http://lushprojects.com/circuitjs/" target="_blank">Circuit Si
   
 1. Did you get _Vout_ = 2.5 V? If not make sure your order of operations are correct. Get help from a parent if you need to.  
   1. Change the value of the potentiometer slider. See how the voltage on the wire (_Vout_) changes as you move the slider.  
-  1. Change the resistor value to 10K and the Potentiometer value to 10K (K means thousand, so 10K means 10,000). This will more fully represent our circuit we will build.  
+  1. Change the resistor value to 10K and the Potentiometer value to 10K (K means thousand, so 10K means 10,000). This will more fully represent our circuit we will build on our breadboard.  
   1. Put the slider in the middle so that R1 and R2 on the potentiometer both equal 5K.  
-  1. What values do you get for V and I on _Vout_? Plug the values from our new circuit into the voltage divider equation.  
+  1. What values do you get for V and I on _Vout_? Plug the values from our new circuit into the voltage divider equation. What is Vout now? 
     1. _Vin_ is still 5  
 	1. R1 is now 10000  
 	1. R2 is now 5000  
-  
+  1. Play around with the circuit any way you want. Experiment.  
   
