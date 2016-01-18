@@ -43,3 +43,22 @@ then press space bar, then select one end of the power source and drag it until 
 1. After you get it to light you can change the color of the LED by right-clicking on the LED and selecting 'edit' then put 1's and 0's in the color boxes to make the color you want. For example, 1 on red and one on blue makes purple.  
      
 1. Also try right-clicking on the resistor to edit it also. Try changing the value from 100 to 330. make it smaller and bigger and see how the current changes.  
+  
+##Push your changes to Github  
+1. Save your code in the Arduino IDE. Make sure it is saved inside your Arduino102 directory.  
+    
+1. Open Github Desktop and select Arduino102 on the left.  
+  
+1. Make sure your branch is selected. Select the 'Changes' tab near the top of the screen. 
+  
+  ![Commit](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/GithubDesktopChanges.png)  
+  
+1. Enter some text to name your commit in the 'Summary' box near the bottom of the screen. Then press the 'Commit to (your name)' button. 
+  
+  ![Commit](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/GithubDesktopCommitFields.png) 
+  
+1. Press the 'Sync' button in the top right-hand corner of the screen.  
+  
+  ![Sync Button](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/GithubDesktopSyncButton.png)  
+  
+1. All finished!  
