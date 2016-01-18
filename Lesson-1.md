@@ -13,7 +13,6 @@ LEDs are little more complicated, this is a good video but don't feel bad if it 
 <a href="https://github.com/randyshirts/Arduino101/blob/master/Circuit_01/SIK_Lesson1.pdf" target="_blank">Lesson 1 PDF</a>
     
 **Play with the circuit simulator**  
-Circuit Simulator - right-click the link and select 'open in new tab'  
 <a href="http://lushprojects.com/circuitjs/" target="_blank">Circuit Simulator</a>  
   
 _Hook up a power source, a resistor, and an LED_  
@@ -44,21 +43,3 @@ then press space bar, then select one end of the power source and drag it until 
      
 1. Also try right-clicking on the resistor to edit it also. Try changing the value from 100 to 330. make it smaller and bigger and see how the current changes.  
   
-##Push your changes to Github  
-1. Save your code in the Arduino IDE. Make sure it is saved inside your Arduino102 directory.  
-    
-1. Open Github Desktop and select Arduino102 on the left.  
-  
-1. Make sure your branch is selected. Select the 'Changes' tab near the top of the screen. 
-  
-  ![Commit](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/GithubDesktopChanges.png)  
-  
-1. Enter some text to name your commit in the 'Summary' box near the bottom of the screen. Then press the 'Commit to (your name)' button. 
-  
-  ![Commit](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/GithubDesktopCommitFields.png) 
-  
-1. Press the 'Sync' button in the top right-hand corner of the screen.  
-  
-  ![Sync Button](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/GithubDesktopSyncButton.png)  
-  
-1. All finished!  
