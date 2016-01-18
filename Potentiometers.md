@@ -5,11 +5,23 @@
   
 ###Inside a potentiometer  
 <a href="https://www.youtube.com/watch?v=rUkrpqEmXb8" target="_blank">Inside a potentiometer</a>. Only watch to the 5:30 mark in the video, **you do not need to watch the whole thing**.  
+   
+How are potentiometers like resistors?  
+How are they different?  
+They are used all over the place and not just as volume controls. Can you think of other things that use potentiometers?  
   
 ###Voltage Dividers  
 <a href="https://www.youtube.com/watch?v=Htk9xmfoQlg" target="_blank">Voltage Divider Math</a>. Watch until the 4:10 mark. **You do not need to watch the whole thing**
 <a href="https://www.youtube.com/watch?v=EQtwsWJuUPs" target="_blank">Voltage Divider Tutorial</a>  
   
+This can be a difficult concept, do not worry if it is difficult to understand.  
+The main thing to remember is that in a circuit you have a Voltage Source (battery, wall adapter) and that there are voltage drops across all of the other components(resistors, LED, potentiometer)  
+     in the circuit. The sum of the voltage drops is always equal to the power supply voltage. By changing the resistance of a potentiometer we can change the value of the voltage  
+	 drops in a circuit by turning a simple knob. Since the voltage changes when we turn the knob of the potentiometer we can tell what the position(how much the knob is turned) by reading the  
+	 voltage at that point. We will use this to measure the voltage between a resistor and a potentiometer to get an idea of what the position of the potentiometer is.  
+
+  ![Voltage Divider](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/PotVoltageDivider.png)
+
 ###Read the lesson
 Click on this link: <a href="https://github.com/randyshirts/Arduino101/blob/master/Circuit_02/SIK_Lesson2.pdf" target="_blank">Potentiometer Inventor's kit lesson</a>  
 Or go to the Arduino101/Circuit_02/ folder on your computer and open SIK_Lesson2.pdf  
