@@ -22,7 +22,7 @@ Open the <a href="http://lushprojects.com/circuitjs/" target="_blank">Circuit Si
   
 1. We are going to make this circuit.  
   
-  ![Potentiometer Voltage Divider]()  
+  ![Potentiometer Voltage Divider](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/PotSimulatorScreenshot.png)  
 
 1. Press 'v' to get a two-terminal voltage source or go to 'draw', the voltage sources are in the 'inputs and sources' - Select 'Voltage Source (2-Terminal)'  
   
@@ -33,14 +33,30 @@ Open the <a href="http://lushprojects.com/circuitjs/" target="_blank">Circuit Si
      
 1. The Potentiometers are in the 'Passive Components' section under draw, sixth part down. Place a potentiometer on the screen.   
      
-1. Use wires (first item in the draw list) to connect your parts.  
-     
-1. Does your circuit light up? (LEDs only work if you have the positive and negative ends hooked up correctly) if not try disconnecting your power source by deleting the wires connected to it (right-click on the wire and select delete)
-then press space bar, then select one end of the power source and drag it until it turns around (You can also do the same thing to turn around the LED instead).  
-     
-1. The LED should light up red after you reconnect the wires.  
+1. Use wires (first item in the draw list) to connect your parts. 
   
-1. After you get it to light you can change the color of the LED by right-clicking on the LED and selecting 'edit' then put 1's and 0's in the color boxes to make the color you want. For example, 1 on red and one on blue makes purple.  
-     
-1. Also try right-clicking on the resistor to edit it also. Try changing the value from 100 to 330. make it smaller and bigger and see how the current changes.  
+1. Use the 'Resistance' slider on the far right of the screen to change the potentiometer wiper position. Change the potentiometer value so that it R1 and R2 are both 500. You can see the  
+      values of R1 and R2 by looking at the text that appears near the bottom of the screen as you change the slider.  
+	  
+  ![Voltage Divider Simulation](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/PotSimulatorVoltageDivHighlighted.png)  
+    
+1. Hover your mouse on top of the wire between the resistor and the potentiometer. Look at the V and I values near the bottom of the screen. You should see V=2.5 V and I=5 mA. This is our Vout or  
+      the value which will be read to the arduino in our circuit we will build.  
+	  
+1. Do the math. Plug in the values from the simulator circuit into the voltage divider equation. Use a calculator but don't forget to add your resistors before you divide.  
+  1. _Vin_ is your power supply voltage which is 5 in this case.  
+  1. R1 is the resistor value which is 500 in this case.  
+  1. R2 is the R1 value of the potentiometer which is 500 as of now.   
+  
+  ![Voltage Divider Equation](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/VoltageDividerEquation.png) 
+  
+1. Did you get _Vout_ = 2.5 V? If not make sure your order of operations are correct. Get help from a parent if you need to.  
+  1. Change the value of the potentiometer slider. See how the voltage on the wire (_Vout_) changes as you move the slider.  
+  1. Change the resistor value to 10K and the Potentiometer value to 10K (K means thousand, so 10K means 10,000). This will more fully represent our circuit we will build.  
+  1. Put the slider in the middle so that R1 and R2 on the potentiometer both equal 5K.  
+  1. What values do you get for V and I on _Vout_? Plug the values from our new circuit into the voltage divider equation.  
+    1. _Vin_ is still 5  
+	1. R1 is now 10000  
+	1. R2 is now 5000  
+  
   
