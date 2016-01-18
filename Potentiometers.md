@@ -7,12 +7,13 @@
 <a href="https://www.youtube.com/watch?v=rUkrpqEmXb8" target="_blank">Inside a potentiometer</a>. Only watch to the 5:30 mark in the video, **you do not need to watch the whole thing**.  
   
 ###Voltage Dividers  
-<a href="https://www.youtube.com/watch?v=EQtwsWJuUPs" target="_blank">Voltage Divider Tutorial</a>  
 <a href="https://www.youtube.com/watch?v=Htk9xmfoQlg" target="_blank">Voltage Divider Math</a>. Watch until the 4:10 mark. **You do not need to watch the whole thing**
+<a href="https://www.youtube.com/watch?v=EQtwsWJuUPs" target="_blank">Voltage Divider Tutorial</a>  
   
 ###Read the lesson
-<a href="https://github.com/randyshirts/Arduino101/blob/master/Circuit_02/SIK_Lesson2.pdf" target="_blank">Potentiometer Inventor's kit lesson</a>  
-  
+Click on this link: <a href="https://github.com/randyshirts/Arduino101/blob/master/Circuit_02/SIK_Lesson2.pdf" target="_blank">Potentiometer Inventor's kit lesson</a>  
+Or go to the Arduino101/Circuit_02/ folder on your computer and open SIK_Lesson2.pdf  
+
 ###Make the circuit in the simulator
 Open the <a href="http://lushprojects.com/circuitjs/" target="_blank">Circuit Simulator</a>  
   
