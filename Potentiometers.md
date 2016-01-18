@@ -53,13 +53,13 @@ Open the <a href="http://lushprojects.com/circuitjs/" target="_blank">Circuit Si
 	  
   ![Voltage Divider Simulation](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/PotSimulatorVoltageDivHighlighted.png)  
     
-1. Hover your mouse on top of the wire between the resistor and the potentiometer. Look at the V and I values near the bottom of the screen. You should see V=2.5 V and I=5 mA. This is our Vout or  
-      the value which will be read to the arduino in our circuit we will build.  
+1. Hover your mouse on top of the wire between the resistor and the potentiometer. Look at the V and I values near the bottom of the screen. You should see V=2.5 V and I=5 mA.  
+       This is our Vout or the value which will be read to the arduino in our circuit we will build.  
 	  
 1. Do the math. Plug in the values from the simulator circuit into the voltage divider equation. Use a calculator but don't forget to add your resistors before you divide.  
   1. _Vin_ is your power supply voltage which is 5 in this case.  
-  1. R1 is the resistor value which is 500 in this case.  
-  1. R2 is the R1 value of the potentiometer which is 500 as of now.   
+  1. R2 is the resistor value which is 500 in this case.  
+  1. R1 is the R1 value of the potentiometer which is 500 as of now.   
   
   ![Voltage Divider Equation](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/VoltageDividerEquation.png) 
   
@@ -69,7 +69,7 @@ Open the <a href="http://lushprojects.com/circuitjs/" target="_blank">Circuit Si
   1. Put the slider in the middle so that R1 and R2 on the potentiometer both equal 5K.  
   1. What values do you get for V and I on _Vout_? Plug the values from our new circuit into the voltage divider equation. What is Vout now? 
     1. _Vin_ is still 5  
-	1. R1 is now 10000  
-	1. R2 is now 5000  
+	1. R2 is now 10000  
+	1. R1 is now 5000  
   1. Play around with the circuit any way you want. Experiment.  
   
