@@ -22,7 +22,17 @@
   
   When the arduino reads 5 volts from the potentiometer the Analog-to-Converter will convert that to 1023. 0 volts will be 0. To get all the values in between we will use this equation:  
 
-  ![ADC Equation]()
+  ![ADC Equation](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/ADC_Equation.png)  
+
+  So if we turn the knob to where the voltage reads 3 volts we would get 1023 x (3/5), what does that equal?  
+
+  If we use 1.2 volts and 2.4 volts we would put them into the equation like this:  
+
+  ![ADC Equation](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/ADC_Equation_Examples.png)  
+
+  If you graphed our input and our output it might look like this:  
+  
+  ![ADC Equation](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/AnalogToDigitalGraph.png)  
 
 ###Using the Serial Monitor    
   
