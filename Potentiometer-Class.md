@@ -1,14 +1,28 @@
 ###Analog and Digital  
-  
-
-###Analog to digital conversion  
-  
+  Watch these videos
+	<a href="https://www.youtube.com/watch?v=WxJKXGugfh8" target="_blank">What does Analog and Digital mean?</a>  
+	<a href="https://www.youtube.com/watch?v=XCu6L4kQF3k" target="_blank">Analog vs Digital sound</a>   
 
 ###Review voltage dividers  
   
 
 ###Measure voltage from divider  
   
+
+###Analog to digital conversion  
+  When the potentiometer is turned all the way one way the middle wire (wiper) will be at 5 volts, when it is turned all the way around in the opposite direction it will be 0 volts.  
+  We will read the voltage from the wiper into the Arduino's Analog-to-Digital Converter.  
+  
+  How many different positions can we turn the potentiometer knob? Is this an Analog or Digital signal? 
+  
+  The arduino can't read in analog voltages so we need to change the Analog voltage from the potentiometer to digital values.  
+
+  We will be using a 10-bit Analog to Digital Converter. This means that we will get 2 to the 10th power number of combinations. Multiply 2 x 2 x 2 x 2 x 2 x 2 x 2 x 2 x 2. What do you get?  
+      This will be the highest value that the arduino will read in from our voltage divider.    
+  
+  When the arduino reads 5 volts from the potentiometer the Analog-to-Converter will convert that to 1023. 0 volts will be 0. To get all the values in between we will use this equation:  
+
+  ![ADC Equation]()
 
 ###Using the Serial Monitor    
   
