@@ -26,7 +26,7 @@
 
   So if we turn the knob to where the voltage reads 3 volts we would get 1023 x (3/5), what does that equal?  
 
-  If we use 1.2 volts and 2.4 volts we would put them into the equation like this:  
+  If we use 3 volts, 1.2 volts, and 2.4 volts we would put them into the equation like this:  
 
   ![ADC Equation](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/ADC_Equation_Examples.png)  
 
