@@ -1,3 +1,9 @@
+###Grab the latest updates  
+Open Github Desktop  
+Select 'Arduino101' on the left  
+Select the 'master' branch and then press 'sync'   
+Select your branch, press 'Update from master'  
+
 ###Analog and Digital  
   Watch these videos
 	<a href="https://www.youtube.com/watch?v=WxJKXGugfh8" target="_blank">What does Analog and Digital mean?</a>  
@@ -155,6 +161,8 @@
 
   Have fun, play around with your code and your circuit. How else can you use your potentiometer value to change how the LED lights up?  
   
+  Go to Github Desktop, click on the changes tab, Enter a commit summary and press 'Commit to (your name)', then press 'sync'  
+
   You are done. Great work!  
 
     
