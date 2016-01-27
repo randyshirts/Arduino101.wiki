@@ -95,10 +95,10 @@ Select your branch, press 'Update from master'
 ###Write the code  
   Let's make a flow diagram to help us figure out what we need to tell the Arduino to do.  
   A flow diagram uses:  
-    - Circles for the beginning and end of a program  
-	- Squares for actions with only one result  
-	- Diamonds for decisions or questions with more than one outcome.  
-	- Lines to show the possible paths  
+    - __Circles__ for the beginning and end of a program  
+	- __Squares__ for actions with only one result  
+	- __Diamonds__ for decisions or questions with more than one outcome.  
+	- __Lines__ to show the possible paths  
 
   Here is a sample flow diagram:  
   ![Sample Flow Diagram](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/Flow_Chart_Example.jpg)  
