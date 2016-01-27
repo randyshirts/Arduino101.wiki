@@ -146,13 +146,9 @@ Select your branch, press 'Update from master'
   If you get errors uploading you may go to Arduino101/Circuit_02/ and open Ardublock_Circuit02 and compare with your ardublock and see if you made any mistakes.  
        If all else fails upload the Ardublock_Circuit02 to your Arduino.  
 	
-  Go to the arduino IDE and press the button that looks like a magnifying glass in the top right. This will open the serial monitor.  
-      Notice how the potValue on the serial monitor is a value between 0 and 1023. This is because of our analog to digital conversion. 0 represents 0 volts  
-      and 1023 represents 5 volts, and all the values in between represent values between 0 and 5 volts.  
+  Go to the arduino IDE and press the button that looks like a magnifying glass in the top right. This will open the serial monitor. Notice how the potValue on the serial monitor is a value between 0 and 1023. This is because of our analog to digital conversion. 0 represents 0 volts and 1023 represents 5 volts, and all the values in between represent values between 0 and 5 volts.  
 
-  Compare the code that ardublock created in the IDE with the blocks from your ardublock design. Notice how arduBlock created extra lines that are unnecessary.  
-       Like setting up the serial port twice, and having extra serial print lines for spaces (" "). Ardublock writes inefficient code which is hard to understand.  
-	   Which is why we are going to learn more about editing code in the IDE in our next lessons.  
+  Compare the code that ardublock created in the IDE with the blocks from your ardublock design. Notice how arduBlock created extra lines that are unnecessary. Like setting up the serial port twice, and having extra serial print lines for spaces (" "). Ardublock writes inefficient code which is hard to understand. Which is why we are going to learn more about editing code in the IDE in our next lessons.  
 
   Have fun, play around with your code and your circuit. How else can you use your potentiometer value to change how the LED lights up?  
   
