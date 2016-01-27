@@ -53,18 +53,18 @@ Select your branch, press 'Update from master'
 
   To use the serial monitor we have to put the following code in our Setup section:
 
-  `  
-  void Setup{  
-  Serial.begin(9600);   
-  }  
-  `  
+    
+   void Setup{  
+   Serial.begin(9600);   
+   }  
+    
 
   Then to print something to the serial monitor use the following code:  
-  `  
-  int potValue = AnalogRead(5);   
-  Serial.print("Potentiometer Voltage - ");   
-  Serial.println(potValue);  
-  `  
+    
+   int potValue = AnalogRead(5);   
+   Serial.print("Potentiometer Voltage - ");   
+   Serial.println(potValue);  
+    
   
   This line makes or declares a variable called potValue which is an integer.  
   `  
@@ -107,36 +107,36 @@ Select your branch, press 'Update from master'
   ![Sample Flow Diagram](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/Flow_Chart_Example.jpg)  
 
   Put the following blocks in the right places on the diagram. Draw your own diagram.   
-  1. Start  
-  1. Read Analog Port and set variable, name variable potValue   
-  1. Turn on and off LED with a delay of potValue      
-  1. Run setup code 
-  1. Send variable value to serial port   
-  1. Send "PotValue: " message to serial port and create a new line  
+  - Start  
+  - Read Analog Port and set variable, name variable potValue   
+  - Turn on and off LED with a delay of potValue      
+  - Run setup code 
+  - Send variable value to serial port   
+  - Send "PotValue: " message to serial port and create a new line  
 
   ![Flow Diagram](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/flowDiagramBlank.png)  
   
   Open Ardublock:  
-  1. Open the Arduino IDE  
-  1. Select 'Tools' on the top menu.  
-  1. Select 'Ardublock'  
+  a. Open the Arduino IDE  
+  b. Select 'Tools' on the top menu.  
+  c. Select 'Ardublock'  
 
   Take your flow diagram and start in the loop section of your program with block number 1  
-  1. Use a 'Set Number Variable' block, name the variable potValue, and use the 'analog pin #' as the value  
+  a. Use a 'Set Number Variable' block, name the variable potValue, and use the 'analog pin #' as the value  
   
   Use block number 2 for the next line in the loop section  
-  1. Use 'set digital pin', remember that the LED is on pin 13   
-  1. Don't forget to add a delay for potValue milliseconds each time you set the digital pin  
+  a. Use 'set digital pin', remember that the LED is on pin 13   
+  b. Don't forget to add a delay for potValue milliseconds each time you set the digital pin  
 	
   Use block 3 for the next line in the loop section  
-  1. Use the 'Serial Print' block in the communications section.    
-  1. Replace message with 'PotValue: '  
-  1. Set 'new line' to false  
+  a. Use the 'Serial Print' block in the communications section.    
+  b. Replace message with 'PotValue: '  
+  c. Set 'new line' to false  
 
   Use block 4 for the final line in the loop section  
-  1. Use the 'Serial println' block  
-  1. Use the 'glue' block with the arrow at the end instead of message  
-  1. Attach potValue to the glue block  
+  a. Use the 'Serial println' block  
+  b. Use the 'glue' block with the arrow at the end instead of message  
+  c. Attach potValue to the glue block  
 
   Press 'Save As' and save it in your Arduino101/Circuit_02/ folder  
 
