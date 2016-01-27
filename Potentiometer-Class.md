@@ -59,10 +59,10 @@ Select your branch, press 'Update from master'
   }  
   `  
 
-  Then to print something to the serial monitor use the follwing code:  
+  Then to print something to the serial monitor use the following code:  
   `  
-  int potValue = AnalogRead(5);  
-  Serial.print("Potentiometer Voltage - ");  
+  int potValue = AnalogRead(5);   
+  Serial.print("Potentiometer Voltage - ");   
   Serial.println(potValue);  
   `  
   
@@ -93,9 +93,7 @@ Select your branch, press 'Update from master'
   
   Build the circuit in the lesson.   
 
-  The voltage divider is the potentiometer in this circuit. One side of the potentiometer is one resistor and the other side   
-       is another resistor. The middle lead(wire) from the potentiometer is the wiper which will always be in the middle of  
-	   the two resistors. We are measuring the middle lead.    
+  The voltage divider is the potentiometer in this circuit. One side of the potentiometer is one resistor and the other side is another resistor. The middle lead(wire) from the potentiometer is the wiper which will always be in the middle of the two resistors. We are measuring the middle lead.    
 
 ###Write the code  
   Let's make a flow diagram to help us figure out what we need to tell the Arduino to do.  
@@ -106,7 +104,7 @@ Select your branch, press 'Update from master'
 	- Lines to show the possible paths  
 
   Here is a sample flow diagram:  
-  ![Sample Flow Diagram](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/Flow_Chart_Example.jpeg)  
+  ![Sample Flow Diagram](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/Flow_Chart_Example.jpg)  
 
   Put the following blocks in the right places on the diagram. Draw your own diagram.   
   1. Start  
@@ -116,29 +114,29 @@ Select your branch, press 'Update from master'
   1. Send variable value to serial port   
   1. Send "PotValue: " message to serial port and create a new line  
 
-  ![Flow Diagram](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/FlowDiagramBlank.png)  
+  ![Flow Diagram](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/flowDiagramBlank.png)  
   
   Open Ardublock:  
-    1. Open the Arduino IDE  
-	1. Select 'Tools' on the top menu.  
-	1. Select 'Ardublock'  
+  1. Open the Arduino IDE  
+  1. Select 'Tools' on the top menu.  
+  1. Select 'Ardublock'  
 
   Take your flow diagram and start in the loop section of your program with block number 1  
-    1. Use a 'Set Number Variable' block, name the variable potValue, and use the 'analog pin #' as the value  
+  1. Use a 'Set Number Variable' block, name the variable potValue, and use the 'analog pin #' as the value  
   
   Use block number 2 for the next line in the loop section  
-    1. Use 'set digital pin', remember that the LED is on pin 13  
-	1. Don't forget to add a delay for potValue milliseconds each time you set the digital pin  
+  1. Use 'set digital pin', remember that the LED is on pin 13   
+  1. Don't forget to add a delay for potValue milliseconds each time you set the digital pin  
 	
   Use block 3 for the next line in the loop section  
-    1. Use the 'Serial Print' block in the communications section.    
-	1. Replace message with 'PotValue: '  
-	1. Set 'new line' to false  
+  1. Use the 'Serial Print' block in the communications section.    
+  1. Replace message with 'PotValue: '  
+  1. Set 'new line' to false  
 
   Use block 4 for the final line in the loop section  
-    1. Use the 'Serial println' block  
-	1. Use the 'glue' block with the arrow at the end instead of message  
-	1. Attach potValue to the glue block  
+  1. Use the 'Serial println' block  
+  1. Use the 'glue' block with the arrow at the end instead of message  
+  1. Attach potValue to the glue block  
 
   Press 'Save As' and save it in your Arduino101/Circuit_02/ folder  
 
