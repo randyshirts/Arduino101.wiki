@@ -5,11 +5,10 @@
 
 ###Review voltage dividers  
   In a circuit with two series resistors the voltage across the resistors(V1 and V2) must add up to the supply voltage(Vin)
-  ![Voltage Divider Equation](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/VoltageDividerEquation.png) 
-
-  If we use two 10k Ohm resistors and a 5 volt supply. What will be the voltage across each resistor? Use the following equation.  
-  ![Voltage Divider Equation](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/VoltageDividerEquation.png)   
-
+  ![Voltage Divider Equation](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/VoltageDividerEquation.png)  
+    
+  If we use two 10k Ohm resistors and a 5 volt supply. What will be the voltage across each resistor?   
+    
 ###Measure voltage from divider  
   Now set up the following circuit, then plug your Arduino board into your computer. You do not need to program anything.  
   ![Voltage Divider Circuit](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/VoltageDividerVoltmeter.png)  
