@@ -4,10 +4,15 @@
 	<a href="https://www.youtube.com/watch?v=XCu6L4kQF3k" target="_blank">Analog vs Digital sound</a>   
 
 ###Review voltage dividers  
-  
+  In a circuit with two series resistors the voltage across the resistors(V1 and V2) must add up to the supply voltage(Vin)
+  ![Voltage Divider Equation](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/VoltageDividerEquation.png) 
+
+  If we use two 10k Ohm resistors and a 5 volt supply. What will be the voltage across each resistor? Use the following equation.  
+  ![Voltage Divider Equation](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/VoltageDividerEquation.png)   
 
 ###Measure voltage from divider  
-  
+  Now set up the following circuit, then plug your Arduino board into your computer. You do not need to program anything.  
+  ![Voltage Divider Circuit](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/VoltageDividerVoltmeter.png)  
 
 ###Analog to digital conversion  
   When the potentiometer is turned all the way one way the middle wire (wiper) will be at 5 volts, when it is turned all the way around in the opposite direction it will be 0 volts.  
