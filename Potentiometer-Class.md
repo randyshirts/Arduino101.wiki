@@ -53,19 +53,16 @@ Select your branch, press 'Update from master'
 
   To use the serial monitor we have to put the following code in our Setup section:
 
+      void Setup{  
+      Serial.begin(9600);   
+      }  
     
-   void Setup{  
-   Serial.begin(9600);   
-   }  
-    
-
   Then to print something to the serial monitor use the following code:  
+      
+      int potValue = AnalogRead(5);   
+      Serial.print("Potentiometer Voltage - ");   
+      Serial.println(potValue);  
     
-   int potValue = AnalogRead(5);   
-   Serial.print("Potentiometer Voltage - ");   
-   Serial.println(potValue);  
-    
-  
   This line makes or declares a variable called potValue which is an integer.  
   `  
   int potValue  
